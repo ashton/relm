@@ -1,0 +1,9 @@
+{
+  "name": "relm",
+  "sources": [{ "dir": ".", "subdirs": false }],
+  "package-specs": [{ "module": "esmodule", "in-source": true }],
+  "suffix": ".res.mjs",
+  "jsx": { "version": 4, "module": "Vdom" },
+  "bs-dependencies": ["@rescript/core", "rescript-snabbdom"],
+  "bsc-flags": ["-open RescriptCore"]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "relm",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "res:build": "rescript",
+    "res:dev": "rescript -w",
+    "res:clean": "rescript clean",
+    "dev": "vite",
+    "build": "rescript && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@rescript/core": "^1.6.0",
+    "rescript-snabbdom": "file:../rescript-snabbdom",
+    "snabbdom": "^3.6.2"
+  },
+  "devDependencies": {
+    "rescript": "^11.1.4",
+    "vite": "^8.1.5"
+  },
+  "allowScripts": {
+    "rescript@11.1.4": true
+  }
+}
